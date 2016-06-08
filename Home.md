@@ -7,7 +7,7 @@ The [module section](#modules) lists the most common modules.
 
 ## Usage
 
-In general, consult the [API documentation](https://github.com/rdf-ext/rdf-ext-spec/blob/gh-pages/API.md) for details about how to interact with the library.
+In general, consult the [API documentation](API-0.3.x) for details about how to interact with the library.
 
 ### node.js
 
