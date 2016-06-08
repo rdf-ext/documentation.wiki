@@ -15,7 +15,7 @@ Also see [rdf-formats-common](https://github.com/rdf-ext/rdf-formats-common) if 
 
 ### Serializers
 
-* [Abstract](https:https://github.com/rdf-ext/rdf-ext-spec/blob/gh-pages/API.md//github.com/rdf-ext/rdf-serializer-abstract) - Can be used to implement own serializers 
+* [Abstract](https://github.com/rdf-ext/rdf-serializer-abstract) - Can be used to implement own serializers 
 * [JSON-LD](https://github.com/rdf-ext/rdf-serializer-jsonld) - Outputs JSON-LD in flat document form
 * [N-Triples](https://github.com/rdf-ext/rdf-serializer-ntriples) - Uses the `.toNT()` method to serialize N-Triples
 * [RDF/XML](https://github.com/ICO2S/rdf-serializer-xml) - A basic RDF/XML serializer
