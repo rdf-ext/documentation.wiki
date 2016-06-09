@@ -1,6 +1,6 @@
 # rdf-fetch
 
-Uses [Fetch](https://fetch.spec.whatwg.org/) to send and receive a RDF-Ext Graphs over HTTP.
+Uses [Fetch](https://fetch.spec.whatwg.org/) to send and receive RDF-Ext Graphs over HTTP.
 `rdf-format-commons` is used to serialize and parse the graph data.
 
 ## Usage
